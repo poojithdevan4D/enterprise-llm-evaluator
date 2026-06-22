@@ -1,0 +1,50 @@
+[
+  {
+    "key": "qwen7",
+    "id": "qwen/qwen-2.5-7b-instruct",
+    "name": "Qwen 2.5 7B",
+    "params_b": 7
+  },
+  {
+    "key": "qwen72",
+    "id": "qwen/qwen-2.5-72b-instruct",
+    "name": "Qwen 2.5 72B",
+    "params_b": 72
+  },
+  {
+    "key": "llama8",
+    "id": "meta-llama/llama-3.1-8b-instruct",
+    "name": "Llama 3.1 8B",
+    "params_b": 8
+  },
+  {
+    "key": "llama70",
+    "id": "meta-llama/llama-3.1-70b-instruct",
+    "name": "Llama 3.1 70B",
+    "params_b": 70
+  },
+  {
+    "key": "llama33",
+    "id": "meta-llama/llama-3.3-70b-instruct",
+    "name": "Llama 3.3 70B",
+    "params_b": 70
+  },
+  {
+    "key": "nemo",
+    "id": "mistralai/mistral-nemo",
+    "name": "Mistral Nemo 12B",
+    "params_b": 12
+  },
+  {
+    "key": "gemma12",
+    "id": "google/gemma-3-12b-it",
+    "name": "Gemma 3 12B",
+    "params_b": 12
+  },
+  {
+    "key": "gemma27",
+    "id": "google/gemma-3-27b-it",
+    "name": "Gemma 3 27B",
+    "params_b": 27
+  }
+]

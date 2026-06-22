@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Invoice Extraction",
+    "difficulty": "Easy",
+    "prompt": "Extract the fields from this line item: 'Invoice 4421 from vendor CloudSoft for the amount of $320.'\nOutput ONLY a single flat JSON object with the keys: [\"invoice\", \"vendor\", \"amount\"]. Do not output any other text.",
+    "required_keys": [
+      "invoice",
+      "vendor",
+      "amount"
+    ],
+    "ground_truth": {
+      "invoice": "4421",
+      "vendor": "CloudSoft",
+      "amount": "$320"
+    }
+  },
+  {
+    "name": "Action-Item Extraction",
+    "difficulty": "Medium",
+    "prompt": "From this email, extract the single action item: 'Hi John, please pay invoice INV-88392 to AcmeCorp by next Thursday.'\nOutput ONLY a single flat JSON object with the keys: [\"assignee\", \"task\", \"deadline\"]. Do not output any other text.",
+    "required_keys": [
+      "assignee",
+      "task",
+      "deadline"
+    ],
+    "ground_truth": {
+      "assignee": "John",
+      "task": "pay invoice INV-88392 to AcmeCorp",
+      "deadline": "next Thursday"
+    }
+  }
+]

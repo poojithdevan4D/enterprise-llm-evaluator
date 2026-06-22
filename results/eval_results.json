@@ -1,0 +1,413 @@
+[
+  {
+    "model": "Gemma 3 12B",
+    "model_id": "google/gemma-3-12b-it",
+    "params_b": 12,
+    "status": "ok",
+    "format_reliability": 100.0,
+    "content_correctness": 100.0,
+    "composite": 100.0,
+    "errors": 0,
+    "tests": [
+      {
+        "test": "Easy: Basic extraction",
+        "difficulty": "Easy",
+        "valid_json": true,
+        "content_score": 1.0,
+        "detail": {
+          "invoice_number": 1.0,
+          "date": 1.0,
+          "total_amount": 1.0
+        },
+        "seconds": 2.16
+      },
+      {
+        "test": "Medium: Mixed format extraction",
+        "difficulty": "Medium",
+        "valid_json": true,
+        "content_score": 1.0,
+        "detail": {
+          "invoice_number": 1.0,
+          "date": 1.0,
+          "total_amount": 1.0,
+          "supplier_name": 1.0,
+          "tax_amount": 1.0
+        },
+        "seconds": 2.35
+      },
+      {
+        "test": "Hard: Complex and noisy extraction",
+        "difficulty": "Hard",
+        "valid_json": true,
+        "content_score": 1.0,
+        "detail": {
+          "invoice_number": 1.0,
+          "date": 1.0,
+          "total_amount": 1.0,
+          "supplier_name": 1.0,
+          "tax_amount": 1.0,
+          "line_items": 1.0
+        },
+        "seconds": 4.1
+      }
+    ]
+  },
+  {
+    "model": "Gemma 3 27B",
+    "model_id": "google/gemma-3-27b-it",
+    "params_b": 27,
+    "status": "ok",
+    "format_reliability": 100.0,
+    "content_correctness": 100.0,
+    "composite": 100.0,
+    "errors": 0,
+    "tests": [
+      {
+        "test": "Easy: Basic extraction",
+        "difficulty": "Easy",
+        "valid_json": true,
+        "content_score": 1.0,
+        "detail": {
+          "invoice_number": 1.0,
+          "date": 1.0,
+          "total_amount": 1.0
+        },
+        "seconds": 8.73
+      },
+      {
+        "test": "Medium: Mixed format extraction",
+        "difficulty": "Medium",
+        "valid_json": true,
+        "content_score": 1.0,
+        "detail": {
+          "invoice_number": 1.0,
+          "date": 1.0,
+          "total_amount": 1.0,
+          "supplier_name": 1.0,
+          "tax_amount": 1.0
+        },
+        "seconds": 1.92
+      },
+      {
+        "test": "Hard: Complex and noisy extraction",
+        "difficulty": "Hard",
+        "valid_json": true,
+        "content_score": 1.0,
+        "detail": {
+          "invoice_number": 1.0,
+          "date": 1.0,
+          "total_amount": 1.0,
+          "supplier_name": 1.0,
+          "tax_amount": 1.0,
+          "line_items": 1.0
+        },
+        "seconds": 2.97
+      }
+    ]
+  },
+  {
+    "model": "Qwen 2.5 7B",
+    "model_id": "qwen/qwen-2.5-7b-instruct",
+    "params_b": 7,
+    "status": "ok",
+    "format_reliability": 100.0,
+    "content_correctness": 99.3,
+    "composite": 99.3,
+    "errors": 0,
+    "tests": [
+      {
+        "test": "Easy: Basic extraction",
+        "difficulty": "Easy",
+        "valid_json": true,
+        "content_score": 1.0,
+        "detail": {
+          "invoice_number": 1.0,
+          "date": 1.0,
+          "total_amount": 1.0
+        },
+        "seconds": 4.2
+      },
+      {
+        "test": "Medium: Mixed format extraction",
+        "difficulty": "Medium",
+        "valid_json": true,
+        "content_score": 1.0,
+        "detail": {
+          "invoice_number": 1.0,
+          "date": 1.0,
+          "total_amount": 1.0,
+          "supplier_name": 1.0,
+          "tax_amount": 1.0
+        },
+        "seconds": 4.64
+      },
+      {
+        "test": "Hard: Complex and noisy extraction",
+        "difficulty": "Hard",
+        "valid_json": true,
+        "content_score": 0.98,
+        "detail": {
+          "invoice_number": 1.0,
+          "date": 1.0,
+          "total_amount": 1.0,
+          "supplier_name": 1.0,
+          "tax_amount": 1.0,
+          "line_items": 0.88
+        },
+        "seconds": 1.62
+      }
+    ]
+  },
+  {
+    "model": "Qwen 2.5 72B",
+    "model_id": "qwen/qwen-2.5-72b-instruct",
+    "params_b": 72,
+    "status": "ok",
+    "format_reliability": 100.0,
+    "content_correctness": 98.8,
+    "composite": 98.8,
+    "errors": 0,
+    "tests": [
+      {
+        "test": "Easy: Basic extraction",
+        "difficulty": "Easy",
+        "valid_json": true,
+        "content_score": 1.0,
+        "detail": {
+          "invoice_number": 1.0,
+          "date": 1.0,
+          "total_amount": 1.0
+        },
+        "seconds": 4.58
+      },
+      {
+        "test": "Medium: Mixed format extraction",
+        "difficulty": "Medium",
+        "valid_json": true,
+        "content_score": 1.0,
+        "detail": {
+          "invoice_number": 1.0,
+          "date": 1.0,
+          "total_amount": 1.0,
+          "supplier_name": 1.0,
+          "tax_amount": 1.0
+        },
+        "seconds": 3.89
+      },
+      {
+        "test": "Hard: Complex and noisy extraction",
+        "difficulty": "Hard",
+        "valid_json": true,
+        "content_score": 0.9643333333333333,
+        "detail": {
+          "invoice_number": 1.0,
+          "date": 1.0,
+          "total_amount": 1.0,
+          "supplier_name": 1.0,
+          "tax_amount": 1.0,
+          "line_items": 0.786
+        },
+        "seconds": 9.63
+      }
+    ]
+  },
+  {
+    "model": "Llama 3.1 70B",
+    "model_id": "meta-llama/llama-3.1-70b-instruct",
+    "params_b": 70,
+    "status": "ok",
+    "format_reliability": 100.0,
+    "content_correctness": 85.4,
+    "composite": 85.4,
+    "errors": 0,
+    "tests": [
+      {
+        "test": "Easy: Basic extraction",
+        "difficulty": "Easy",
+        "valid_json": true,
+        "content_score": 1.0,
+        "detail": {
+          "invoice_number": 1.0,
+          "date": 1.0,
+          "total_amount": 1.0
+        },
+        "seconds": 1.33
+      },
+      {
+        "test": "Medium: Mixed format extraction",
+        "difficulty": "Medium",
+        "valid_json": true,
+        "content_score": 0.8,
+        "detail": {
+          "invoice_number": 1.0,
+          "date": 1.0,
+          "total_amount": 0.5,
+          "supplier_name": 1.0,
+          "tax_amount": 0.5
+        },
+        "seconds": 2.77
+      },
+      {
+        "test": "Hard: Complex and noisy extraction",
+        "difficulty": "Hard",
+        "valid_json": true,
+        "content_score": 0.7618333333333333,
+        "detail": {
+          "invoice_number": 1.0,
+          "date": 1.0,
+          "total_amount": 0.5,
+          "supplier_name": 1.0,
+          "tax_amount": 0.5,
+          "line_items": 0.571
+        },
+        "seconds": 3.99
+      }
+    ]
+  },
+  {
+    "model": "Mistral Nemo 12B",
+    "model_id": "mistralai/mistral-nemo",
+    "params_b": 12,
+    "status": "ok",
+    "format_reliability": 100.0,
+    "content_correctness": 84.8,
+    "composite": 84.8,
+    "errors": 0,
+    "tests": [
+      {
+        "test": "Easy: Basic extraction",
+        "difficulty": "Easy",
+        "valid_json": true,
+        "content_score": 1.0,
+        "detail": {
+          "invoice_number": 1.0,
+          "date": 1.0,
+          "total_amount": 1.0
+        },
+        "seconds": 3.32
+      },
+      {
+        "test": "Medium: Mixed format extraction",
+        "difficulty": "Medium",
+        "valid_json": true,
+        "content_score": 0.8,
+        "detail": {
+          "invoice_number": 1.0,
+          "date": 1.0,
+          "total_amount": 0.5,
+          "supplier_name": 1.0,
+          "tax_amount": 0.5
+        },
+        "seconds": 2.61
+      },
+      {
+        "test": "Hard: Complex and noisy extraction",
+        "difficulty": "Hard",
+        "valid_json": true,
+        "content_score": 0.7451666666666666,
+        "detail": {
+          "invoice_number": 1.0,
+          "date": 1.0,
+          "total_amount": 0.5,
+          "supplier_name": 1.0,
+          "tax_amount": 0.5,
+          "line_items": 0.471
+        },
+        "seconds": 6.55
+      }
+    ]
+  },
+  {
+    "model": "Llama 3.3 70B",
+    "model_id": "meta-llama/llama-3.3-70b-instruct",
+    "params_b": 70,
+    "status": "ok",
+    "format_reliability": 100.0,
+    "content_correctness": 79.8,
+    "composite": 79.8,
+    "errors": 0,
+    "tests": [
+      {
+        "test": "Easy: Basic extraction",
+        "difficulty": "Easy",
+        "valid_json": true,
+        "content_score": 0.8333333333333334,
+        "detail": {
+          "invoice_number": 1.0,
+          "date": 1.0,
+          "total_amount": 0.5
+        },
+        "seconds": 2.36
+      },
+      {
+        "test": "Medium: Mixed format extraction",
+        "difficulty": "Medium",
+        "valid_json": true,
+        "content_score": 0.8,
+        "detail": {
+          "invoice_number": 1.0,
+          "date": 1.0,
+          "total_amount": 0.5,
+          "supplier_name": 1.0,
+          "tax_amount": 0.5
+        },
+        "seconds": 2.46
+      },
+      {
+        "test": "Hard: Complex and noisy extraction",
+        "difficulty": "Hard",
+        "valid_json": true,
+        "content_score": 0.7618333333333333,
+        "detail": {
+          "invoice_number": 1.0,
+          "date": 1.0,
+          "total_amount": 0.5,
+          "supplier_name": 1.0,
+          "tax_amount": 0.5,
+          "line_items": 0.571
+        },
+        "seconds": 17.41
+      }
+    ]
+  },
+  {
+    "model": "Llama 3.1 8B",
+    "model_id": "meta-llama/llama-3.1-8b-instruct",
+    "params_b": 8,
+    "status": "ok",
+    "format_reliability": 33.3,
+    "content_correctness": 100.0,
+    "composite": 33.3,
+    "errors": 0,
+    "tests": [
+      {
+        "test": "Easy: Basic extraction",
+        "difficulty": "Easy",
+        "valid_json": true,
+        "content_score": 1.0,
+        "detail": {
+          "invoice_number": 1.0,
+          "date": 1.0,
+          "total_amount": 1.0
+        },
+        "seconds": 1.23
+      },
+      {
+        "test": "Medium: Mixed format extraction",
+        "difficulty": "Medium",
+        "valid_json": false,
+        "content_score": null,
+        "detail": "did not parse as JSON",
+        "seconds": 4.09
+      },
+      {
+        "test": "Hard: Complex and noisy extraction",
+        "difficulty": "Hard",
+        "valid_json": false,
+        "content_score": null,
+        "detail": "did not parse as JSON",
+        "seconds": 1.84
+      }
+    ]
+  }
+]

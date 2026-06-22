@@ -1,0 +1,21 @@
+{
+  "model": "Gemma 3 12B",
+  "params_b": 12,
+  "daily_volume": 50000,
+  "hardware": "RTX 4090 24GB",
+  "local_monthly_cost": 86,
+  "cloud_monthly_cost": 34,
+  "breakeven_daily_queries": 130000,
+  "pricing_source": "live",
+  "price_per_million_input": 0.05,
+  "regulated": false,
+  "recommendation": "cloud",
+  "reason": "At ~50,000 queries/day you are below the rough break-even of ~130,000/day, so cloud is roughly cheaper.",
+  "assumptions": {
+    "electricity_per_kwh": 0.12,
+    "depreciation_months": 36,
+    "avg_input_tokens": 150,
+    "avg_output_tokens": 100,
+    "days_per_month": 30
+  }
+}
